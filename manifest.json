@@ -1,0 +1,327 @@
+{
+  "title": "Whispers in the Static",
+  "start": "n01",
+  "draft": {
+    "kind": "complete MiniMax H3 render",
+    "only_draft_limitation": "lower resolution",
+    "requested_resolution": "256x419",
+    "h3_response_resolution": "256x416",
+    "encoded_resolution": "256x420",
+    "display_height": 419,
+    "codec_padding_rows": 4,
+    "source": "story_v02.twee",
+    "source_sha256": "c6f61bd4c93d10dff74d6c4c6d48d3b8c63a088bda9af43ab872429b59cee885",
+    "render_signature": "e2901cb2d8593f4806f9",
+    "generator": "minimax-h3-r2v via local API",
+    "aesthetic": "handheld infrared NightShot found footage"
+  },
+  "clips": {
+    "n01": {
+      "src": "h3-draft-419p/clips/n01.mp4",
+      "duration": 15.104,
+      "title": "Foyer \u2014 The Lock-In Begins",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n01",
+      "source_passage_sha256": "f51cd2f4814549376f525f316f241544c674b2048fe64f83de5db734c3ac80d9",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "9907a42300626157a68e6055ec368c00587cf2383f41e2ee5594ca4e96c6ddb8",
+      "choice": {
+        "at": 12.104,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Follow the pale blur straight up the grand staircase",
+            "next": "n02"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Investigate the hallway tucked beneath the stairs first",
+            "next": "n03"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n02": {
+      "src": "h3-draft-419p/clips/n02.mp4",
+      "duration": 14.208,
+      "title": "Second Floor Hallway \u2014 The Ticking Corridor",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n02",
+      "source_passage_sha256": "7dbf6437a1b02536525f8577c717a0121d7b6c5b7ec03b56d16669a808eac318",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 1,
+      "sha256": "0da0bc8d126b84bcf0a3f1cffbeededdfb565ace8a1d8afd7e5c3ce458da246c",
+      "choice": {
+        "at": 11.208,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Head down the ticking hallway toward the Master Bedroom",
+            "next": "n04"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Step into the side room with the nursery door",
+            "next": "n05"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n03": {
+      "src": "h3-draft-419p/clips/n03.mp4",
+      "duration": 14.208,
+      "title": "West Wing Corridor \u2014 The Ground Level",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n03",
+      "source_passage_sha256": "a5fd9a3f7921604a729c336a2b668ad38168eda60104dc05f31a8ad82909509f",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "24e1228793c152c8409c549733dfb0f0eead9ad90dc63a3633af19910fa5340c",
+      "choice": {
+        "at": 11.208,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Investigate the parlor leading to the Victorian Doll Room",
+            "next": "n06"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Follow the corridor toward the cold draft in the Nursery",
+            "next": "n07"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n04": {
+      "src": "h3-draft-419p/clips/n04.mp4",
+      "duration": 14.208,
+      "title": "Master Bedroom \u2014 The Empty Bed",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n04",
+      "source_passage_sha256": "115a20fdbf66a8db61b65055faa1590483a2e3bd5a15bd9fddab48962f1f3baa",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "24920f86b8b8183f7c31ab805b50218b988f252dbb2299090da26aa303751fdf",
+      "choice": {
+        "at": 11.208,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Head straight up the stairs into the Attic passage",
+            "next": "n11"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Stop and check the ornate vanity mirror in the corner first",
+            "next": "n08"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n05": {
+      "src": "h3-draft-419p/clips/n05.mp4",
+      "duration": 14.208,
+      "title": "Toy Room \u2014 The Rhythm",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n05",
+      "source_passage_sha256": "ac6613f915330c32975c97f1c4acf5f8eda54a61c9c37e03f1cc42e8d62acfbb",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "6901c2b7ec0c4918cd5013e777e170125b6c592f222776ac0421831592fe328d",
+      "choice": {
+        "at": 11.208,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Spin the camera around to catch whatever is behind you",
+            "next": "n09"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Back out of the room slowly without turning around",
+            "next": "n10"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n06": {
+      "src": "h3-draft-419p/clips/n06.mp4",
+      "duration": 14.208,
+      "title": "Victorian Doll Room \u2014 Whispering Porcelain",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n06",
+      "source_passage_sha256": "31895fd247c8d68057203bf3f8412c4b658b0884f6278b4facf58b92367e8bc8",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "55c940c1159f235b81827f7f480e7db75d3c74433cd2f1094028923629e8e1db",
+      "choice": {
+        "at": 11.208,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Lean in close to get a micro-shot of the teeth",
+            "next": "n12"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Drop the camera to your chest and bolt for the exit",
+            "next": "n13"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n07": {
+      "src": "h3-draft-419p/clips/n07.mp4",
+      "duration": 14.208,
+      "title": "Nursery \u2014 The Out-of-Sync Mobile",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n07",
+      "source_passage_sha256": "aaa07f5325a2195feb48e5a129abc4851fefb80b4c9392a3d27b5804d9aa0e54",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "942f8e958ba6334a6b56773e5d9a8710df6fd6675642edcc927e95bb31491df8",
+      "choice": {
+        "at": 11.208,
+        "window": 3.0,
+        "options": [
+          {
+            "key": "ArrowLeft",
+            "label": "Grab the mobile to force it to stop spinning",
+            "next": "n14"
+          },
+          {
+            "key": "ArrowRight",
+            "label": "Point the night-vision camera straight down into the crib",
+            "next": "n15"
+          }
+        ],
+        "default": 0
+      }
+    },
+    "n08": {
+      "src": "h3-draft-419p/clips/n08.mp4",
+      "duration": 14.208,
+      "title": "Master Bedroom \u2014 Mirror Trap",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n08",
+      "source_passage_sha256": "855d966b67b25dc3bd11c5f959fa7535a6238d94cc045239c67eaffaec718a99",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "d6334dba7f25aad57d733ee80be228e99e829da05959e7d89634b56283f13de1",
+      "outcome": "lose"
+    },
+    "n09": {
+      "src": "h3-draft-419p/clips/n09.mp4",
+      "duration": 14.208,
+      "title": "Toy Room \u2014 The Swarm",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n09",
+      "source_passage_sha256": "acd4e6fea66d5441c346fb969a990ef76303b9b66ede2dbdc5024548b609bc65",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "c19fc0f749587e5b5b20d472e0fb1fd4372712734ff339d86e981cbb3d99686f",
+      "outcome": "lose"
+    },
+    "n10": {
+      "src": "h3-draft-419p/clips/n10.mp4",
+      "duration": 14.208,
+      "title": "Toy Room \u2014 Backing Out",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n10",
+      "source_passage_sha256": "de09742598d915a5208eb8f2e0452268942c2ccac6a27fcbd9da898526dae2d7",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "c5b5f6a9edaa7c308b46dc9ca6358bf99707142de0d324515ddd077a91b03ebd",
+      "outcome": "lose"
+    },
+    "n11": {
+      "src": "h3-draft-419p/clips/n11.mp4",
+      "duration": 14.208,
+      "title": "Attic Corridor \u2014 The Final Reveal",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n11",
+      "source_passage_sha256": "cf18d6704def4e2c33c46768d169bb127586934093dc81c15bb3f4669d69f8a7",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "c478a818738608fa4f25d529e3ffbf9dc82bd4201a09827644eb3bbef9aec478",
+      "outcome": "win"
+    },
+    "n12": {
+      "src": "h3-draft-419p/clips/n12.mp4",
+      "duration": 14.208,
+      "title": "Victorian Doll Room \u2014 Bite Size",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n12",
+      "source_passage_sha256": "188f0e8ce9fc899d3225f2b1614c476d8b1fd5eefa4c1fd70f2d90293fab4431",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "971fcf7fb2e76f87fed832e30acfcfab41a762bdf3caecc59027d11027f81e16",
+      "outcome": "lose"
+    },
+    "n13": {
+      "src": "h3-draft-419p/clips/n13.mp4",
+      "duration": 14.208,
+      "title": "Victorian Doll Room \u2014 The Stampede",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n13",
+      "source_passage_sha256": "c108a81bde53d0d5bf6b4ad31cb69a0d85983c86227aeeb0e7fd40130fd0a375",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "106cb5931e1610bde5cdb75959d06015e98d623d04ae28dcbd642ffa4a0f7a1d",
+      "outcome": "lose"
+    },
+    "n14": {
+      "src": "h3-draft-419p/clips/n14.mp4",
+      "duration": 14.208,
+      "title": "Nursery \u2014 Static Touch",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n14",
+      "source_passage_sha256": "fa091fae8c2fc5323ecbcf2d414ab5ce104214dfc64976f353082cca6cbbb2f3",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 0,
+      "sha256": "e2f81563551b377344f813313688eabd39849fe50db4bbff065eeaa718a9178a",
+      "outcome": "lose"
+    },
+    "n15": {
+      "src": "h3-draft-419p/clips/n15.mp4",
+      "duration": 14.208,
+      "title": "Nursery \u2014 The Bottom of the Crib",
+      "draft": true,
+      "draft_limitation": "lower resolution only",
+      "source_passage": "n15",
+      "source_passage_sha256": "e789f413d020f15a239e4ea3fbcb635ec782eeecfca108c15721f42356eb3dab",
+      "generator": "MiniMax H3 via local API",
+      "approved_take": 1,
+      "sha256": "664fd540348c614fd8c03daef7f115d0801811613f901c3d682753323d1c595c",
+      "outcome": "lose"
+    }
+  }
+}
